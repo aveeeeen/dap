@@ -1,0 +1,17 @@
+services:
+  dap-dev:
+    build:
+      context: .
+    container_name: dap_project
+    volumes:
+      - ./app:/usr/app # カレントディレクトリをコンテナの/appにマウント
+    environment:
+      - QT_X11_NO_MITSHM=1 # 共有メモリのエラー回避
+      - DISPLAY=:1
+      - PULSE_SERVER=tcp:host.docker.internal:4713 # ホスト側のIPを指定
+    # command: /bin/bash -c rm /tmp/.X1-lock && vncserver :1 -geometry 320x480 -depth 24 && websockify -D --web=/usr/share/novnc/ 8080 localhost:5901rm /tmp/.X1-lock && vncserver :1 -geometry 320x480 -depth 24 && websockify -D --web=/usr/share/novnc/ 8080 localhost:590
+    ports:
+      - 8080:8080
+    privileged: true # オーディオデバイスやGPIOへのアクセスを見越して
+    stdin_open: true
+    tty: true

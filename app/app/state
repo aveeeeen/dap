@@ -1,0 +1,24 @@
+sw_volume: 100
+audio_device_state:1:PulseAudio Network Stream
+state: pause
+current: 9
+time: 110.648000
+random: 0
+repeat: 1
+single: 0
+consume: 0
+crossfade: 0
+mixrampdb: 0.000000
+mixrampdelay: -1.000000
+playlist_begin
+0:Minor Science - Second Language/Minor Science - Second Language - 01 Second Language (Intro).flac
+1:Minor Science - Second Language/Minor Science - Second Language - 02 Balconies.flac
+2:Minor Science - Second Language/Minor Science - Second Language - 03 Polyglottal.flac
+3:Minor Science - Second Language/Minor Science - Second Language - 04 Spoken And Unspoken.flac
+4:Minor Science - Second Language/Minor Science - Second Language - 05 Second Language (Tender Phonemes).flac
+5:Minor Science - Second Language/Minor Science - Second Language - 06 For Want Of Gelt.flac
+6:Minor Science - Second Language/Minor Science - Second Language - 07 Blue Deal.flac
+7:Minor Science - Second Language/Minor Science - Second Language - 08 Gone Rouge.flac
+8:Minor Science - Second Language/Minor Science - Second Language - 09 Second Language (Kid The Moon).flac
+9:Minor Science - Second Language/Minor Science - Second Language - 10 Voiced And Unvoiced.flac
+playlist_end
